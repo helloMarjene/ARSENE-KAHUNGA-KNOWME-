@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Kahunga;Arsene;;;
+FN:Arsene Kahunga
+ORG:M.A.R.J.E.N.E Software Development
+TITLE:Founder & Software Developer
+TEL;TYPE=CELL,VOICE:+256704125517
+EMAIL;TYPE=WORK:hello@marjenesoftwaredev.com
+URL:https://knowme-arsene.vercel.app/arsene
+ADR;TYPE=WORK:;;Kampala;;;Uganda
+END:VCARD

@@ -1,0 +1,947 @@
+[
+  {
+    "asset": "assets/archive/portrait-001.jpg",
+    "source": "arsene (1).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-002.jpg",
+    "source": "arsene (2).jpeg",
+    "width": 495,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-003.jpg",
+    "source": "arsene (3).jpeg",
+    "width": 620,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-004.jpg",
+    "source": "arsene (4).jpeg",
+    "width": 808,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-005.jpg",
+    "source": "arsene (5).jpeg",
+    "width": 618,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-006.jpg",
+    "source": "arsene (6).jpeg",
+    "width": 807,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-007.jpg",
+    "source": "arsene (7).jpeg",
+    "width": 1080,
+    "height": 1070,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-008.jpg",
+    "source": "arsene (8).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-009.jpg",
+    "source": "arsene (9).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-010.jpg",
+    "source": "arsene (10).jpeg",
+    "width": 807,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-011.jpg",
+    "source": "arsene (11).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-012.jpg",
+    "source": "arsene (12).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-013.jpg",
+    "source": "arsene (13).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-014.jpg",
+    "source": "arsene (14).jpeg",
+    "width": 689,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-015.jpg",
+    "source": "arsene (15).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-016.jpg",
+    "source": "arsene (16).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-017.jpg",
+    "source": "arsene (17).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-018.jpg",
+    "source": "arsene (18).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-019.jpg",
+    "source": "arsene (19).jpeg",
+    "width": 626,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-020.jpg",
+    "source": "arsene (20).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-021.jpg",
+    "source": "arsene (21).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-022.jpg",
+    "source": "arsene (22).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-023.jpg",
+    "source": "arsene (23).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-024.jpg",
+    "source": "arsene (24).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-025.jpg",
+    "source": "arsene (25).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-026.jpg",
+    "source": "arsene (26).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-027.jpg",
+    "source": "arsene (27).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-028.jpg",
+    "source": "arsene (28).jpeg",
+    "width": 810,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-029.jpg",
+    "source": "arsene (29).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-030.jpg",
+    "source": "arsene (30).jpeg",
+    "width": 892,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-031.jpg",
+    "source": "arsene (31).jpeg",
+    "width": 759,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-032.jpg",
+    "source": "arsene (32).jpeg",
+    "width": 620,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-033.jpg",
+    "source": "arsene (33).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-034.jpg",
+    "source": "arsene (34).jpeg",
+    "width": 540,
+    "height": 1040,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-035.jpg",
+    "source": "arsene (35).jpeg",
+    "width": 540,
+    "height": 1040,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-036.jpg",
+    "source": "arsene (36).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-037.jpg",
+    "source": "arsene (37).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-038.jpg",
+    "source": "arsene (38).jpeg",
+    "width": 1100,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-039.jpg",
+    "source": "arsene (39).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-040.jpg",
+    "source": "arsene (40).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-041.jpg",
+    "source": "arsene (41).jpeg",
+    "width": 508,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-042.jpg",
+    "source": "arsene (42).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-043.jpg",
+    "source": "arsene (43).jpeg",
+    "width": 586,
+    "height": 1041,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-044.jpg",
+    "source": "arsene (44).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-045.jpg",
+    "source": "arsene (45).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-046.jpg",
+    "source": "arsene (46).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-047.jpg",
+    "source": "arsene (47).jpeg",
+    "width": 827,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-048.jpg",
+    "source": "arsene (48).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-049.jpg",
+    "source": "arsene (49).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-050.jpg",
+    "source": "arsene (50).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-051.jpg",
+    "source": "arsene (51).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-052.jpg",
+    "source": "arsene (52).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-053.jpg",
+    "source": "arsene (53).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-054.jpg",
+    "source": "arsene (54).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-055.jpg",
+    "source": "arsene (55).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-056.jpg",
+    "source": "arsene (56).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-057.jpg",
+    "source": "arsene (57).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-058.jpg",
+    "source": "arsene (58).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-059.jpg",
+    "source": "arsene (59).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-060.jpg",
+    "source": "arsene (60).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-061.jpg",
+    "source": "arsene (61).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-062.jpg",
+    "source": "arsene (62).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-063.jpg",
+    "source": "arsene (63).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-064.jpg",
+    "source": "arsene (64).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-065.jpg",
+    "source": "arsene (65).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-066.jpg",
+    "source": "arsene (66).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-067.jpg",
+    "source": "arsene (67).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-068.jpg",
+    "source": "arsene (68).jpeg",
+    "width": 812,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-069.jpg",
+    "source": "arsene (69).jpeg",
+    "width": 719,
+    "height": 1022,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-070.jpg",
+    "source": "arsene (70).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-071.jpg",
+    "source": "arsene (71).jpeg",
+    "width": 733,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-072.jpg",
+    "source": "arsene (72).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-073.jpg",
+    "source": "arsene (73).jpeg",
+    "width": 690,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-074.jpg",
+    "source": "arsene (74).jpeg",
+    "width": 1100,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-075.jpg",
+    "source": "arsene (75).jpeg",
+    "width": 843,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-076.jpg",
+    "source": "arsene (76).jpeg",
+    "width": 607,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-077.jpg",
+    "source": "arsene (77).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-078.jpg",
+    "source": "arsene (78).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-079.jpg",
+    "source": "arsene (79).jpeg",
+    "width": 734,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-080.jpg",
+    "source": "arsene (80).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-081.jpg",
+    "source": "arsene (81).jpeg",
+    "width": 628,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-082.jpg",
+    "source": "arsene (82).jpeg",
+    "width": 652,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-083.jpg",
+    "source": "arsene (83).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-084.jpg",
+    "source": "arsene (84).jpeg",
+    "width": 757,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-085.jpg",
+    "source": "arsene (85).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-086.jpg",
+    "source": "arsene (86).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-087.jpg",
+    "source": "arsene (87).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-088.jpg",
+    "source": "arsene (88).jpeg",
+    "width": 824,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-089.jpg",
+    "source": "arsene (89).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-090.jpg",
+    "source": "arsene (90).jpeg",
+    "width": 664,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-091.jpg",
+    "source": "arsene (91).jpeg",
+    "width": 793,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-092.jpg",
+    "source": "arsene (92).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-093.jpg",
+    "source": "arsene (93).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-094.jpg",
+    "source": "arsene (94).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-095.jpg",
+    "source": "arsene (95).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-096.jpg",
+    "source": "arsene (96).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-097.jpg",
+    "source": "arsene (97).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-098.jpg",
+    "source": "arsene (98).jpeg",
+    "width": 728,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-099.jpg",
+    "source": "arsene (99).jpeg",
+    "width": 495,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-100.jpg",
+    "source": "arsene (100).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-101.jpg",
+    "source": "arsene (101).jpeg",
+    "width": 828,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-102.jpg",
+    "source": "arsene (102).jpeg",
+    "width": 828,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-103.jpg",
+    "source": "arsene (103).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-104.jpg",
+    "source": "arsene (104).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-105.jpg",
+    "source": "arsene (105).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-106.jpg",
+    "source": "arsene (106).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-107.jpg",
+    "source": "arsene (107).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-108.jpg",
+    "source": "arsene (108).jpeg",
+    "width": 828,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-109.jpg",
+    "source": "arsene (109).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-110.jpg",
+    "source": "arsene (110).jpeg",
+    "width": 720,
+    "height": 971,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-111.jpg",
+    "source": "arsene (111).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-112.jpg",
+    "source": "arsene (112).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-113.jpg",
+    "source": "arsene (113).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-114.jpg",
+    "source": "arsene (114).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-115.jpg",
+    "source": "arsene (115).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-116.jpg",
+    "source": "arsene (116).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-117.jpg",
+    "source": "arsene (117).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-118.jpg",
+    "source": "arsene (118).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-119.jpg",
+    "source": "arsene (119).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-120.jpg",
+    "source": "arsene (120).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-121.jpg",
+    "source": "arsene (121).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-122.jpg",
+    "source": "arsene (122).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-123.jpg",
+    "source": "arsene (123).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-124.jpg",
+    "source": "arsene (124).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-125.jpg",
+    "source": "arsene (125).jpeg",
+    "width": 707,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-126.jpg",
+    "source": "arsene (126).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-127.jpg",
+    "source": "arsene (127).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-128.jpg",
+    "source": "arsene (128).jpeg",
+    "width": 797,
+    "height": 1080,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-129.jpg",
+    "source": "arsene (129).jpeg",
+    "width": 635,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-130.jpg",
+    "source": "arsene (130).jpeg",
+    "width": 619,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-131.jpg",
+    "source": "arsene (131).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-132.jpg",
+    "source": "arsene (132).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-133.jpg",
+    "source": "arsene (133).jpeg",
+    "width": 825,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-134.jpg",
+    "source": "arsene (134).jpeg",
+    "width": 618,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  },
+  {
+    "asset": "assets/archive/portrait-135.jpg",
+    "source": "arsene (135).jpeg",
+    "width": 790,
+    "height": 1100,
+    "use": "Image archive gallery and hero carousel"
+  }
+]
